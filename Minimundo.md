@@ -1,0 +1,2 @@
+## Minimundo
+Os jogos serão postados pelos CDC's(Criadores de contéudos),podendo ser usuários com níveis "hierárquicos" superiores aos demais. Não sendo totalmente aberto para que não gere posts semelhantes. As avaliações mais votadas serão consideradas de maior prioridade sendo as primeiras a aparecer. Um usuário normal se tornará um CDC apartir de uma quantidade de comentários e avaliações em outros posts. Os jogos mais votados e os mais 'hateados' serão mostrados como principais.
