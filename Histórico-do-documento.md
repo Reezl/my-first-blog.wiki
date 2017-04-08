@@ -1,1 +1,0 @@
-OBS: Devido o Pedro Henrique está sem computador, ele ficou com a parte de criação do modelo conceitual.
